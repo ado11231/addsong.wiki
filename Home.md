@@ -1,4 +1,4 @@
-# addsong
+<h1 align="center">addsong</h1>
 
 * addsong takes a song name or a YouTube link, downloads the song, tags it, and puts it in Apple Music.
 * This wiki is a map. Every doc lives in the [repository](https://github.com/ado11231/addsong/tree/main/docs), and the links here point there, so there is only one copy to keep current.
